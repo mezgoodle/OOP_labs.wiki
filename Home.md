@@ -6,3 +6,4 @@ Here there are lists:
 - [Third lab](https://github.com/mezgoodle/OOP_labs/wiki/Third-lab)
 - [Fourth lab](https://github.com/mezgoodle/OOP_labs/wiki/Fourth-lab)
 - [Fifth lab](https://github.com/mezgoodle/OOP_labs/wiki/Fifth-lab)
+- [Sixth lab](https://github.com/mezgoodle/OOP_labs/wiki/Sixth-lab)
